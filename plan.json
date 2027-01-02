@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "version": "2027.01.01d",
+ "key": "MCowBQYDK2VwAyEA1Wi280lkynVXT6y5ow2mZTca/bBAlm/ovmR+jKnkbYw=",
+ "lists": [
+  {
+   "name": "feed.json",
+   "text": "to-sign-public.json",
+   "bytes": 1280,
+   "sha256": "2802ac988a5160d47107fc738da6e77067a6e5ace25d9a4291ea89c7e4db1b29"
+  },
+  {
+   "name": "feed-p.json",
+   "text": "to-sign-personal.json",
+   "bytes": 1888,
+   "sha256": "3ff42ae0a158861e077116d1f67dabf16dfb720aba6c5ecf420ad3b3564d1e3d"
+  }
+ ],
+ "files": [
+  {
+   "to": "sidelight-desktop/sidelight-updates",
+   "name": "Sidelight-2027.01.01d.zip",
+   "bytes": 17205088,
+   "sha256": "2e73fd66b53f0990f5d202c9987d8932ad2d897fc4f08c2c3bc096220249bfc9"
+  },
+  {
+   "to": "sidelight-desktop/sidelight-updates",
+   "name": "Sidelight-p-2027.01.01d.zip",
+   "bytes": 17085988,
+   "sha256": "62e21c19bce490ac6f363e45a1c7b9da0cd6433cfc0abc6d7f49fc28436e4c77"
+  },
+  {
+   "to": "sidelight-desktop/sidelight",
+   "name": "Sidelight-Setup.exe",
+   "bytes": 52638720,
+   "sha256": "8de18c4dd9c44b75868ea24709fe9e9b8d534f9482814803cd7b83e8f5105e9d"
+  }
+ ],
+ "needs": {
+  "tag": "helpers-1",
+  "files": [
+   {
+    "name": "look.onnx",
+    "bytes": 34229790,
+    "sha256": "482ca3991100fb2d2221fd065e42515f5f61764744489d5609847f463e466fe9"
+   },
+   {
+    "name": "ask.onnx",
+    "bytes": 7442651,
+    "sha256": "9b5c4198fb7c17adbd6d11ad4e9e1c78f1881c5b3331acfd8cbb71a802906b65"
+   },
+   {
+    "name": "fill.onnx",
+    "bytes": 51761555,
+    "sha256": "a028e589cec9c67a571eb4f7bc66bf5029faae4d64b44ea20b5d4707adf1bfcb"
+   },
+   {
+    "name": "depth.onnx",
+    "bytes": 28847722,
+    "sha256": "2c0dd636aad36ccd2cda1fc909b534dad24b72aea174cbae20d5d9981ce0b8cb"
+   },
+   {
+    "name": "ort.js",
+    "bytes": 54326,
+    "sha256": "ba56803cb8c8a96bb8622192e5df9e9c86a93212a53bb1463c5f1f4eb0c4dc2b"
+   },
+   {
+    "name": "ort-wasm-simd-threaded.mjs",
+    "bytes": 24738,
+    "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+   },
+   {
+    "name": "ort-wasm-simd-threaded.wasm",
+    "bytes": 14848852,
+    "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+   },
+   {
+    "name": "licenses-parts.txt",
+    "bytes": 23333,
+    "sha256": "691b71a2126c476532d223f40b3eeec160907c2439d4dbf4a8d9cf633ec42c6b"
+   },
+   {
+    "name": "licenses-depth.txt",
+    "bytes": 351243,
+    "sha256": "15df863d95ed819b97c97c30c7a30c8a065f2e14e44a9eefe17ec0cb8e22e442"
+   }
+  ]
+ }
+}
